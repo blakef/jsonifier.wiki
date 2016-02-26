@@ -1,1 +1,4 @@
-Welcome to the jsonifier wiki!
+# A collection of examples
+
+- [Inheritance](inheritance.md): modify how JSONifier handles your data
+
